@@ -42,13 +42,13 @@ ezem-mosaicos-lp/
 
 Tudo veio do briefing do formulário (respondido pelo Edyelc) e do resumo de contrato da QH4. Nada foi inventado: sem anos de empresa, sem obras próprias, sem depoimentos, sem garantias e sem dados técnicos de pedra.
 
-- Pedras: Quartzito São Thomé (direto da mina), Quartzito Branca, Ouro Velho e Chumbita, Pedra Cariri, borda de piscina em Pedra Cariri, Pedra Castelo, Pedra Medieval Bege, Pedra Moledo, mosaicos; pedras do Piauí, Paraíba e interior do Ceará.
+- Pedras: Quartzito São Thomé (direto da mina), Quartzito Branca, Ouro Velho e Chumbita, Pedra Cariri, borda de piscina em Pedra Cariri, Pedra Castelo, Pedra Medieval Bege, Pedra Moledo, Pedra Paralelepípedo, mosaicos; pedras do Piauí, Paraíba e interior do Ceará.
 - Serviços: atendimento técnico, controle de qualidade, cubagem correta, entrega terceirizada, pós-venda.
 - Experiência: mais de 20 anos no ramo da construção e mais de 10 como representante visitando obras (sem citar nomes, porque o cliente não quer aparecer).
 - Logística: Fortaleza e região metropolitana; interior do Ceará por fretes parceiros. Máquina de corte de pequeno porte.
 - Horário: segunda a sexta, 07:30 às 11:30 e 13:00 às 17:00.
 - Posicionamento marcado no briefing: alto luxo, moderno, técnico, "Pedras Naturais Nobres". Fundo mesclado. Sem preferência de fonte ou paleta, então: Poppins + Inter e as cores da logo (marinho #0E2240 e dourado #C9A84C).
-- Fotos: as 7 pastas enviadas pelo Erick (Borda de Piscina Cariri, Moledo, Medieval, Castelo, Cariri, Quartzito, São Thomé). Ficaram de fora prints com interface de celular, foto com figurinha e a de baixa resolução.
+- Fotos: as 7 pastas enviadas pelo Erick (Borda de Piscina Cariri, Moledo, Medieval, Castelo, Cariri, Quartzito, São Thomé). Depois, o Erick mandou as fotos da Pedra Paralelepípedo (3 usadas; o print do chat ficou de fora). Ficaram de fora prints com interface de celular, foto com figurinha e a de baixa resolução.
 
 ## Headline
 
