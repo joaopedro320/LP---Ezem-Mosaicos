@@ -45,11 +45,13 @@
       document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
     });
     if (foco) tab.focus();
-    if (window.matchMedia('(max-width:860px)').matches) tab.scrollIntoView({ block: 'nearest', inline: 'center', behavior: reduz ? 'auto' : 'smooth' });
     track('pedra_visualizada', { pedra: tab.querySelector('.n').textContent });
   }
   tabs.forEach(function (t, i) {
-    t.addEventListener('click', function () { ativa(t); });
+    t.addEventListener('click', function () {
+      ativa(t);
+      if (window.matchMedia('(max-width:860px)').matches) document.getElementById(t.getAttribute('aria-controls')).scrollIntoView({ block: 'start', behavior: reduz ? 'auto' : 'smooth' });
+    });
     t.addEventListener('keydown', function (e) {
       var n = null;
       if (e.key === 'ArrowDown' || e.key === 'ArrowRight') n = tabs[(i + 1) % tabs.length];

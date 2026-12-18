@@ -91,18 +91,16 @@ p{margin:0}
 .amostra{background:var(--pedra);padding:clamp(4rem,8vw,7rem) 0}
 .amostra__cab{display:grid;grid-template-columns:1fr 1fr;gap:2rem 4rem;align-items:end;margin-bottom:3rem}
 .amostra__intro{color:var(--cinza);max-width:46ch}
-.amostra__grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:3rem;align-items:start}
-.amostra__lista{display:flex;flex-direction:column;border-top:1px solid var(--linha);position:sticky;top:96px}
-.amostra__lista button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:.15rem;padding:.75rem 0 .75rem 1.1rem;border-bottom:1px solid var(--linha);position:relative;transition:padding .3s var(--ease)}
-.amostra__lista button::before{content:"";position:absolute;left:0;top:.75rem;bottom:.75rem;width:3px;background:var(--ouro);transform:scaleY(0);transition:transform .35s var(--ease)}
-.amostra__lista .n{font-family:var(--f-tit);font-weight:500;font-size:1.06rem;color:var(--cinza);line-height:1.3;transition:color .25s}
-.amostra__lista .u{font-size:.85rem;color:var(--cinza);opacity:.8}
-.amostra__lista button:hover .n{color:var(--tinta)}
-.amostra__lista button[aria-selected="true"]{padding-left:1.4rem}
-.amostra__lista button[aria-selected="true"]::before{transform:scaleY(1)}
-.amostra__lista button[aria-selected="true"] .n{color:var(--marinho)}
-.amostra__lista button:focus-visible{outline:2px solid var(--ouro);outline-offset:-2px}
-.painel{animation:entra .55s var(--ease)}
+.amostra__grid{display:flex;flex-direction:column;gap:2rem}
+.amostra__lista{display:flex;flex-wrap:wrap;gap:.5rem;padding-bottom:1.5rem;border-bottom:1px solid var(--linha)}
+.amostra__lista button{all:unset;box-sizing:border-box;cursor:pointer;display:inline-flex;align-items:center;padding:.55rem 1.05rem;border:1px solid var(--linha);border-radius:40px;background:var(--branco);transition:background .25s,border-color .25s}
+.amostra__lista .n{font-family:var(--f-tit);font-weight:500;font-size:.95rem;color:var(--tinta);line-height:1.2;white-space:nowrap;transition:color .25s}
+.amostra__lista .u{display:none}
+.amostra__lista button:hover{border-color:var(--ouro)}
+.amostra__lista button[aria-selected="true"]{background:var(--marinho);border-color:var(--marinho)}
+.amostra__lista button[aria-selected="true"] .n{color:#fff}
+.amostra__lista button:focus-visible{outline:2px solid var(--ouro);outline-offset:2px}
+.painel{animation:entra .55s var(--ease);scroll-margin-top:84px}
 @keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
 .painel__fotos{display:grid;grid-template-columns:1.6fr 1fr;grid-template-rows:1fr 1fr;gap:.75rem;height:clamp(360px,42vw,520px)}
 .painel__fotos img{width:100%;height:100%;min-height:0;min-width:0;object-fit:cover;border-radius:2px;background:var(--pedra-2)}
@@ -223,7 +221,6 @@ p{margin:0}
 @media (max-width:1080px){
   .topo__nav{display:none}
   .topo__cta{margin-left:auto}
-  .amostra__grid{grid-template-columns:240px minmax(0,1fr);gap:2rem}
   .passos{grid-template-columns:repeat(3,1fr);row-gap:2rem}
   .passos li:nth-child(4){border-left:0;padding-left:0}
 }
@@ -236,14 +233,10 @@ p{margin:0}
   .hero__risco{display:none}
   .amostra__cab,.processo__cab,.obras__cab{grid-template-columns:1fr}
   .obras__ctrl{grid-column:1;grid-row:auto}
-  .amostra__grid{grid-template-columns:1fr;gap:1.5rem}
-  .amostra__lista{position:static;flex-direction:row;overflow-x:auto;border-top:0;gap:.5rem;padding-bottom:.5rem;margin-inline:-1.25rem;padding-inline:1.25rem;scrollbar-width:none}
-  .amostra__lista::-webkit-scrollbar{display:none}
-  .amostra__lista button{flex:0 0 auto;border:1px solid var(--linha);border-radius:40px;padding:.55rem 1rem;background:var(--branco)}
-  .amostra__lista button::before,.amostra__lista .u{display:none}
-  .amostra__lista button[aria-selected="true"]{padding-left:1rem;background:var(--marinho);border-color:var(--marinho)}
-  .amostra__lista button[aria-selected="true"] .n{color:#fff}
-  .amostra__lista .n{font-size:.95rem;white-space:nowrap}
+  .amostra__grid{gap:1.5rem}
+  .amostra__lista{gap:.4rem;padding-bottom:1.25rem}
+  .amostra__lista button{padding:.5rem .8rem;min-height:40px}
+  .amostra__lista .n{font-size:.85rem}
   .painel__fotos{height:auto;grid-template-columns:1fr 1fr;grid-template-rows:auto}
   .painel__fotos .f1{grid-column:1/3;grid-row:auto;aspect-ratio:4/3;clip-path:none}
   .painel__fotos .f2,.painel__fotos .f3{aspect-ratio:1/1}
