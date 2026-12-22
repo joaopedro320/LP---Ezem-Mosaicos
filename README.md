@@ -18,8 +18,10 @@ ezem-mosaicos-lp/
 └── assets/
     ├── css/style.css
     ├── js/main.js
-    └── img/              35 fotos em .webp, logo em SVG, favicon, ícones e og-image.jpg
+    └── img/              56 fotos em .webp, logo em SVG, favicon, ícones e og-image.jpg
 ```
+
+> `/assets` tem cache de 1 ano na Vercel. Ao mudar o CSS, aumente o `?v=` do `style.css` no `index.html`.
 
 ## Como publicar na Vercel
 
@@ -42,13 +44,13 @@ ezem-mosaicos-lp/
 
 Tudo veio do briefing do formulário (respondido pelo Edyelc) e do resumo de contrato da QH4. Nada foi inventado: sem anos de empresa, sem obras próprias, sem depoimentos, sem garantias e sem dados técnicos de pedra.
 
-- Pedras: Quartzito São Thomé (direto da mina), Pedra São Thomé Polar 10x10, Quartzito Branca, Ouro Velho e Chumbita, Pedra Cariri, borda de piscina em Pedra Cariri, Pedra Castelo, Pedra Medieval Bege, Pedra Moledo, Pedra Paralelepípedo, Pedra Portuguesa, Pedra Portuguesa Branca, Pedra Chumbita 10x20, Quartzito Ouro Velho Lisa, Pedra Quixadá, Pedra Castelo 80x100C, Banco de Jardim em Pedra Cariri, mosaicos; pedras do Piauí, Paraíba e interior do Ceará.
+- Pedras: Quartzito São Thomé (direto da mina), Pedra São Thomé Polar 10x10, Quartzito Branca, Ouro Velho e Chumbita, Pedra Cariri, borda de piscina em Pedra Cariri, Pedra Castelo, Pedra Medieval Bege, Pedra Moledo, Pedra Moledo Champanhe, Pedra Paralelepípedo, Pedra Portuguesa, Pedra Portuguesa Branca, Pedra Chumbita 10x20, Quartzito Ouro Velho Lisa, Pedra Quixadá, Pedra Castelo 80x100C, Banco de Jardim em Pedra Cariri, mosaicos; pedras do Piauí, Paraíba e interior do Ceará.
 - Serviços: atendimento técnico, controle de qualidade, cubagem correta, entrega terceirizada, pós-venda.
 - Experiência: mais de 20 anos no ramo da construção e mais de 10 como representante visitando obras (sem citar nomes, porque o cliente não quer aparecer).
 - Logística: Fortaleza e região metropolitana; interior do Ceará por fretes parceiros. Máquina de corte de pequeno porte.
 - Horário: segunda a sexta, 07:30 às 11:30 e 13:00 às 17:00.
 - Posicionamento marcado no briefing: alto luxo, moderno, técnico, "Pedras Naturais Nobres". Fundo mesclado. Sem preferência de fonte ou paleta, então: Poppins + Inter e as cores da logo (marinho #0E2240 e dourado #C9A84C).
-- Fotos: as 7 pastas enviadas pelo Erick (Borda de Piscina Cariri, Moledo, Medieval, Castelo, Cariri, Quartzito, São Thomé). Depois, o Erick mandou as fotos da Pedra Paralelepípedo (3 usadas; o print do chat ficou de fora) e da Pedra Portuguesa (3 de 4 usadas: passeio, muro e piso). Em dezembro, mais 6 itens pela tarefa do ClickUp: Pedra Chumbita 10x20 (3 de 4 fotos usadas; as duas da peça na mão eram quase iguais), e uma foto cada para Pedra Castelo 80x100C, Banco de Jardim em Pedra Cariri, Pedra Quixadá, Quartzito Ouro Velho Lisa e Pedra Portuguesa Branca (painel de foto única). Depois, uma foto da Pedra São Thomé Polar 10x10 (muro), também em painel de foto única. Ficaram de fora prints com interface de celular, foto com figurinha e a de baixa resolução.
+- Fotos: as 7 pastas enviadas pelo Erick (Borda de Piscina Cariri, Moledo, Medieval, Castelo, Cariri, Quartzito, São Thomé). Depois, o Erick mandou as fotos da Pedra Paralelepípedo (3 usadas; o print do chat ficou de fora) e da Pedra Portuguesa (3 de 4 usadas: passeio, muro e piso). Em dezembro, mais 6 itens pela tarefa do ClickUp: Pedra Chumbita 10x20 (3 de 4 fotos usadas; as duas da peça na mão eram quase iguais), e uma foto cada para Pedra Castelo 80x100C, Banco de Jardim em Pedra Cariri, Pedra Quixadá, Quartzito Ouro Velho Lisa e Pedra Portuguesa Branca (painel de foto única). Depois, uma foto da Pedra São Thomé Polar 10x10 (muro), também em painel de foto única. Em 22/12, mais 3 fotos pelo ClickUp: Quartzito Branca Almofada em painel de TV (4ª foto do painel de quartzitos), cascata de piscina em São Thomé Polar 10x10 (2ª foto do painel) e Pedra Moledo Champanhe (painel novo); as três foram recortadas para tirar barra do celular, logo sobreposta e áreas de obra. Ficaram de fora prints com interface de celular, foto com figurinha e a de baixa resolução.
 
 ## Headline
 
